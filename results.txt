@@ -1,0 +1,43 @@
+Embedding model: models/gemini-embedding-001
+Total chunks: 6
+Embedding dimension: 3072
+Vector database created.
+
+Question: How much does the beige sofa cost?
+
+Retrieved chunks:
+sofas.txt Distance: 0.2302
+The Nordic Sofa is a beige three-seater sofa made of linen. It costs 1500 SAR and measures 220 cm wide and 90 cm deep.
+sofas.txt Distance: 0.2704
+The Classic Sofa is a brown leather sofa. It costs 2800 SAR and measures 250 cm wide and 100 cm deep.
+
+Answer: Based on the provided context, the beige sofa (The Nordic Sofa) costs 1500 SAR. 
+
+Source: sofas.txt
+--------------------------------------------------
+
+Question: Can I return furniture after delivery?
+
+Retrieved chunks:
+policies.txt Distance: 0.1629
+Customers can return unused furniture within 14 days of delivery.
+policies.txt Distance: 0.3036
+Standard furniture delivery takes between 3 and 5 business days.
+
+Answer: Yes, customers can return unused furniture within 14 days of delivery. 
+
+Source: policies.txt
+--------------------------------------------------
+
+Question: What is the furniture warranty period?
+
+Retrieved chunks:
+policies.txt Distance: 0.2842
+Customers can return unused furniture within 14 days of delivery.
+policies.txt Distance: 0.2877
+Standard furniture delivery takes between 3 and 5 business days.
+
+Answer: Based on the provided context, the information is not available. 
+
+Source: policies.txt
+--------------------------------------------------
